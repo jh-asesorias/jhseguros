@@ -78,6 +78,7 @@
     .coverage{padding:24px;border:1px solid var(--line);border-radius:15px;background:#fff;box-shadow:0 8px 24px #13264f08}
     .coverage .symbol{width:44px;height:44px;border-radius:12px;background:#eef2fb;color:var(--blue);display:grid;place-items:center;font-size:1.25rem;margin-bottom:17px}
     .coverage p{font-size:.94rem;margin-top:9px}
+    .coverage-grid.dos{grid-template-columns:repeat(2,1fr);max-width:780px;margin:auto}
     .coverage.featured{border-color:#cfc2f4;background:linear-gradient(145deg,#fff,#f8f5ff)}
     .special{background:var(--pale)}
     .special-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
@@ -109,7 +110,7 @@
     .cierre-final{padding:0 0 64px}
     .float-wa{position:fixed;right:20px;bottom:20px;width:60px;height:60px;border-radius:50%;display:grid;place-items:center;background:#20c96b;color:#fff;text-decoration:none;font-size:29px;box-shadow:0 8px 25px #0003;z-index:1000}
     @media(max-width:850px){.hero-grid{grid-template-columns:1fr;gap:28px}.hero-visual{min-height:260px}.hero-visual img{height:260px}.coverage-grid{grid-template-columns:repeat(2,1fr)}.special-grid{grid-template-columns:1fr 1fr}}
-    @media(max-width:620px){.wrap{width:min(100% - 30px,1160px)}.hero{padding:54px 0 48px}.hero-grid{gap:25px}.hero-visual{min-height:220px}.hero-visual img{height:220px}.trust-grid{grid-template-columns:1fr;gap:12px;padding:16px 0}.trust-item{font-size:.88rem}section{padding:55px 0}.coverage-grid,.special-grid,.how-grid{grid-template-columns:1fr}.special-card img{height:220px}.hero-actions{display:grid}.hero-actions .btn{width:100%}.float-wa{width:54px;height:54px;right:14px;bottom:14px}}
+    @media(max-width:620px){.wrap{width:min(100% - 30px,1160px)}.hero{padding:54px 0 48px}.hero-grid{gap:25px}.hero-visual{min-height:220px}.hero-visual img{height:220px}.trust-grid{grid-template-columns:1fr;gap:12px;padding:16px 0}.trust-item{font-size:.88rem}section{padding:55px 0}.coverage-grid,.coverage-grid.dos,.special-grid,.how-grid{grid-template-columns:1fr}.special-card img{height:220px}.hero-actions{display:grid}.hero-actions .btn{width:100%}.float-wa{width:54px;height:54px;right:14px;bottom:14px}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
   </style>
 </head>
@@ -184,50 +185,11 @@
         <div class="section-head">
           <div class="eyebrow">Coberturas adicionales</div>
           <h2>Protección extra para necesidades especiales</h2>
-          <p>Si tu vehículo tiene adaptaciones, llevas remolque o transportas carga, puedes ampliar tu póliza con estas coberturas.</p>
+          <p>Si llevas remolque o transportas carga, puedes ampliar tu póliza con estas coberturas.</p>
         </div>
-        <div class="coverage-grid">
-          <article class="coverage"><div class="symbol">🔧</div><h3>Adaptaciones y conversiones</h3><p>Cubre las modificaciones que se hicieron al vehículo para el uso al que está destinado.</p></article>
-          <article class="coverage"><div class="symbol">⚖</div><h3>Responsabilidad civil por adaptaciones</h3><p>Ampara los daños a terceros causados por las adaptaciones o conversiones del vehículo, en los mismos términos que la responsabilidad civil por daños a terceros.</p></article>
+        <div class="coverage-grid dos">
           <article class="coverage"><div class="symbol">🚚</div><h3>Responsabilidad civil por remolque</h3><p>Cubre los daños que el remolque o los remolques que jala tu vehículo causen a terceros.</p></article>
           <article class="coverage"><div class="symbol">📦</div><h3>Daños por la carga</h3><p>Cubre los daños que la carga que transportas cause a terceros, en los mismos términos que la responsabilidad civil por daños a terceros.</p></article>
-          <article class="coverage"><div class="symbol">🎛</div><h3>Equipo especial</h3><p>Te indemniza por el robo del equipo especial instalado en el vehículo, conforme a lo que se declare en la póliza.</p></article>
-          <article class="coverage featured"><div class="symbol">＋</div><h3>Indemnización adicional por daños parciales</h3><p>Cuando la reparación se indemniza mediante pago de daños, algunas aseguradoras incrementan hasta 30 % el monto de la valuación.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="special" id="carga">
-      <div class="wrap">
-        <div class="special-grid">
-          <article class="special-card">
-            <div class="special-body">
-              <span class="tag">Lo que traes contigo</span>
-              <h3>Protección para tus vehículos recreativos y equipo</h3>
-              <p>Si viajas con tus juguetes de playa o de montaña, existe una protección complementaria para los bienes que transportas en tu camino a México y de regreso a casa, contra daños y robo.</p>
-              <ul>
-                <li>Cuatrimotos (ATV), UTV, razers y buggies</li>
-                <li>Motocicletas y motos acuáticas</li>
-                <li>Lanchas y yates pequeños</li>
-                <li>Kayaks y tablas de surf, paddle surf o windsurf</li>
-              </ul>
-              <p class="fineprint">Los ejemplos son enunciativos, no limitativos. Los bienes deben tener una antigüedad máxima de cinco años.</p>
-            </div>
-          </article>
-          <article class="special-card">
-            <div class="special-body">
-              <span class="tag">Requisitos</span>
-              <h3>¿Cuándo aplica esta protección?</h3>
-              <p>Para que la carga quede protegida, se deben cumplir estas condiciones:</p>
-              <ul>
-                <li>Que se transporte en el vehículo descrito en la póliza de auto.</li>
-                <li>Si va sobre remolque, que este cumpla los criterios de aceptación de la aseguradora.</li>
-                <li>Que cumpla los requisitos legales para circular en territorio nacional.</li>
-                <li>Que no exceda las dimensiones máximas que establece la autoridad mexicana.</li>
-              </ul>
-              <p class="fineprint">La disponibilidad, sumas aseguradas y deducibles dependen de la aseguradora y se confirman al cotizar.</p>
-            </div>
-          </article>
         </div>
       </div>
     </section>
@@ -261,7 +223,7 @@
         <div class="faq">
           <details><summary>¿Mi seguro de Estados Unidos me cubre en México?</summary><p>Por regla general, no. Las pólizas emitidas en Estados Unidos o Canadá no suelen tener validez en México o lo hacen con alcances muy limitados. Para circular con tranquilidad conviene contar con una póliza emitida por una aseguradora mexicana.</p></details>
           <details><summary>¿Es obligatorio contar con seguro?</summary><p>Sí, en carreteras federales. El artículo 63 Bis de la Ley de Caminos, Puentes y Autotransporte Federal establece que todos los vehículos que transiten en vías, caminos y puentes federales deben contar con un seguro que garantice a terceros los daños que pudieran ocasionarse en sus bienes y personas por la conducción del vehículo.</p></details>
-          <details><summary>¿Por cuánto tiempo puedo contratarlo?</summary><p>La vigencia puede ser menor a un año y se ajusta a la duración de tu estancia en México.</p></details>
+          <details><summary>¿Por cuánto tiempo puedo contratarlo?</summary><p>La vigencia puede ser menor a un año y se ajusta a la duración de tu estancia en México. Aun así, te recomiendo contratarla por un año completo: así quedas protegido ante cualquier imprevisto, como alargar tu estancia o volver a viajar en otra fecha.</p></details>
           <details><summary>¿El seguro sustituye el permiso de importación temporal?</summary><p>No. Son trámites distintos. Si tu destino o tu ruta lo requieren, el permiso de importación temporal del vehículo se tramita por separado ante la autoridad correspondiente.</p></details>
           <details><summary>¿Qué necesito para cotizar?</summary><p>Generalmente se solicitan la marca, el modelo, el año y el número de serie (VIN) del vehículo, el estado o la provincia donde está registrado, las fechas del viaje y los datos del conductor. Te indicaré la información necesaria según tu caso.</p></details>
         </div>
