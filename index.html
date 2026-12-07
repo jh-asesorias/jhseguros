@@ -33,10 +33,11 @@
     {
       "@context": "https://schema.org",
       "@type": "InsuranceAgency",
-      "name": "JH SEGUROS - Rafael Jiménez Sánchez",
+      "@id": "https://jhseguros.mx/#organizacion",
+      "name": "JH Seguros",
+      "logo": "https://jhseguros.mx/imagenes/JH%20Seguros%20SF.png",
       "image": "https://jhseguros.mx/rafael-perfil.jpg",
-      "logo": "https://jhseguros.mx/rafael-perfil.jpg",
-      "url": "https://jhseguros.mx",
+      "url": "https://jhseguros.mx/",
       "telephone": "+52 834 311 7556",
       "email": "jhseguros@jhasesorias.com",
       "address": {
@@ -45,7 +46,13 @@
         "addressRegion": "Tamaulipas",
         "addressCountry": "MX"
       },
-      "areaServed": "México",
+      "areaServed": {
+        "@type": "Country",
+        "name": "México"
+      },
+      "founder": {
+        "@id": "https://jhseguros.mx/sobre-mi/#rafael"
+      },
       "sameAs": [
         "https://www.facebook.com/rafaeljimenezsanchezAS",
         "https://www.instagram.com/lord_seguritos/"
@@ -53,7 +60,13 @@
       "description": "Agente Intermediario de Seguros certificado en Planes de Retiro, Gastos Médicos, Autos, Vida, Daños y Negocios. Atención en todo México, con presencia en Ciudad Victoria y Reynosa.",
       "openingHoursSpecification": {
         "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
         "opens": "09:00",
         "closes": "18:00"
       }
