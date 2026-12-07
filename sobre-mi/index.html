@@ -34,11 +34,56 @@
     {
       "@context": "https://schema.org",
       "@type": "Person",
+      "@id": "https://jhseguros.mx/sobre-mi/#rafael",
       "name": "Rafael Jiménez Sánchez",
       "jobTitle": "Agente de Seguros Autorizado",
+      "image": "https://jhseguros.mx/rafael-perfil.jpg",
       "url": "https://jhseguros.mx/sobre-mi/",
-      "worksFor": {"@type": "Organization", "name": "JH Seguros", "url": "https://jhseguros.mx/"},
-      "areaServed": "MX"
+      "worksFor": {
+        "@type": "InsuranceAgency",
+        "@id": "https://jhseguros.mx/#organizacion",
+        "name": "JH Seguros",
+        "url": "https://jhseguros.mx/"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "México"
+      },
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Cédula de Intermediario de Seguros Tipo A1 H382035",
+          "credentialCategory": "Cédula Tipo A1",
+          "identifier": "H382035",
+          "recognizedBy": {
+            "@type": "GovernmentOrganization",
+            "name": "Comisión Nacional de Seguros y Fianzas (CNSF)"
+          },
+          "url": "https://jhseguros.mx/autorizaciones/"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Cédula de Intermediario de Seguros Tipo B Y415335",
+          "credentialCategory": "Cédula Tipo B",
+          "identifier": "Y415335",
+          "recognizedBy": {
+            "@type": "GovernmentOrganization",
+            "name": "Comisión Nacional de Seguros y Fianzas (CNSF)"
+          },
+          "url": "https://jhseguros.mx/autorizaciones/"
+        }
+      ],
+      "knowsAbout": [
+        "Seguro de auto",
+        "Seguro de Auto Turista",
+        "Seguro de hogar",
+        "Seguro de gastos médicos mayores",
+        "Plan personal de retiro (PPR)",
+        "Seguro educativo",
+        "Seguro de vida",
+        "Seguros para negocios",
+        "Responsabilidad civil"
+      ]
     }
     </script>
 

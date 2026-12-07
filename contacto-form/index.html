@@ -42,9 +42,11 @@
     {
       "@context": "https://schema.org",
       "@type": "InsuranceAgency",
-      "name": "JH SEGUROS - Rafael Jiménez Sánchez",
+      "@id": "https://jhseguros.mx/#organizacion",
+      "name": "JH Seguros",
+      "logo": "https://jhseguros.mx/imagenes/JH%20Seguros%20SF.png",
       "image": "https://jhseguros.mx/rafael-perfil.jpg",
-      "url": "https://jhseguros.mx/contacto-form/",
+      "url": "https://jhseguros.mx/",
       "telephone": "+52 834 311 7556",
       "email": "jhseguros@jhasesorias.com",
       "address": {
@@ -53,7 +55,13 @@
         "addressRegion": "Tamaulipas",
         "addressCountry": "MX"
       },
-      "areaServed": ["México"]
+      "areaServed": {
+        "@type": "Country",
+        "name": "México"
+      },
+      "founder": {
+        "@id": "https://jhseguros.mx/sobre-mi/#rafael"
+      }
     }
     </script>
 
