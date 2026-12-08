@@ -108,3 +108,48 @@
         });
     })();
 </script>
+
+<script>
+    // Marca los mensajes de WhatsApp de visitantes que llegaron desde un anuncio de Google.
+    // Google Ads agrega gclid, gbraid o wbraid a la URL cuando la visita viene de un anuncio.
+    // La marca se guarda en la sesión para que se conserve si el visitante navega a otras páginas.
+    (function () {
+        var params = new URLSearchParams(location.search);
+        var desdeAnuncio = params.has('gclid') || params.has('gbraid') || params.has('wbraid');
+        try {
+            if (desdeAnuncio) sessionStorage.setItem('jh_desde_anuncio', '1');
+            desdeAnuncio = desdeAnuncio || sessionStorage.getItem('jh_desde_anuncio') === '1';
+        } catch (e) { /* Si el navegador bloquea el almacenamiento, solo se usa la URL */ }
+        if (!desdeAnuncio) return;
+
+        var AVISO = 'Vi tu anuncio en Google. ';
+
+        // Se ejecuta al terminar de cargar la página para incluir también el botón flotante
+        function marcarEnlaces() {
+        document.querySelectorAll('a[href*="wa.me/"]').forEach(function (enlace) {
+            try {
+                var url = new URL(enlace.href);
+                var texto = url.searchParams.get('text') || 'Hola Rafael, quiero información.';
+                if (texto.indexOf(AVISO.trim()) > -1) return; // ya marcado
+
+                // "Hola Rafael, quiero cotizar…" → "Hola Rafael, vi tu anuncio en Google. Quiero cotizar…"
+                var saludo = 'Hola Rafael, ';
+                if (texto.indexOf(saludo) === 0) {
+                    var resto = texto.slice(saludo.length);
+                    texto = saludo + AVISO.charAt(0).toLowerCase() + AVISO.slice(1) +
+                            resto.charAt(0).toUpperCase() + resto.slice(1);
+                } else {
+                    texto = AVISO + texto;
+                }
+                url.searchParams.set('text', texto);
+                enlace.href = url.toString();
+            } catch (e) { /* Si un enlace no se puede leer, se deja como está */ }
+        });
+        }
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', marcarEnlaces);
+        } else {
+            marcarEnlaces();
+        }
+    })();
+</script>
