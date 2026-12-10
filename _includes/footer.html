@@ -110,46 +110,110 @@
 </script>
 
 <script>
-    // Marca los mensajes de WhatsApp de visitantes que llegaron desde un anuncio de Google.
-    // Google Ads agrega gclid, gbraid o wbraid a la URL cuando la visita viene de un anuncio.
-    // La marca se guarda en la sesión para que se conserve si el visitante navega a otras páginas.
+    // ============================================================
+    // MENSAJES DE WHATSAPP DESDE LA WEB
+    // 1) Todo mensaje que sale de la página empieza con "WS." para
+    //    saber que el prospecto llegó desde jhseguros.mx.
+    //    (Los mensajes que salen directo del anuncio de Google Ads,
+    //    sin pasar por la web, empiezan con "GA." y se configuran
+    //    en Google Ads, no aquí.)
+    // 2) Si la visita llegó desde un anuncio de Google (gclid, gbraid
+    //    o wbraid en la URL), agrega "vi tu anuncio de <producto> en
+    //    Google". El producto se toma de la página donde aterrizó el
+    //    anuncio y se recuerda en la sesión, así que aunque el
+    //    visitante navegue y use un botón general (encabezado, inicio),
+    //    el mensaje dice de qué anuncio viene.
+    // Ejemplo: "WS. Hola Rafael, vi tu anuncio de Seguro de Auto en
+    //           Google. Quiero cotizar mi seguro de auto."
+    // ============================================================
     (function () {
+        var PREFIJO = 'WS. ';
+        var SALUDO = 'Hola Rafael, ';
+
+        // Producto según la carpeta de la página de aterrizaje
+        var PRODUCTOS = {
+            'auto': 'Seguro de Auto',
+            'auto-turista': 'Seguro de Auto Turista',
+            'gmm': 'Gastos Médicos Mayores',
+            'hogar': 'Seguro de Hogar y Paneles Solares',
+            'ppr': 'PPR',
+            'educacion': 'SeguBeca',
+            'vida': 'Seguro de Vida',
+            'mujer': 'Vida Mujer',
+            'productos-vida': 'Vida y Salud',
+            'negocio': 'Seguro para Negocio',
+            'embarcaciones': 'Seguro de Embarcaciones',
+            'danos': 'Seguros de Daños',
+            'rc': 'Responsabilidad Civil'
+        };
+
+        // Detecta si la visita viene de un anuncio y de qué producto
         var params = new URLSearchParams(location.search);
-        var desdeAnuncio = params.has('gclid') || params.has('gbraid') || params.has('wbraid');
+        var llegaDeAnuncio = params.has('gclid') || params.has('gbraid') || params.has('wbraid');
+        var desdeAnuncio = llegaDeAnuncio;
+        var producto = '';
         try {
-            if (desdeAnuncio) sessionStorage.setItem('jh_desde_anuncio', '1');
-            desdeAnuncio = desdeAnuncio || sessionStorage.getItem('jh_desde_anuncio') === '1';
+            if (llegaDeAnuncio) {
+                var carpeta = location.pathname.split('/').filter(Boolean)[0] || '';
+                producto = PRODUCTOS[carpeta] || '';
+                sessionStorage.setItem('jh_desde_anuncio', '1');
+                sessionStorage.setItem('jh_producto_anuncio', producto);
+            } else {
+                desdeAnuncio = sessionStorage.getItem('jh_desde_anuncio') === '1';
+                producto = sessionStorage.getItem('jh_producto_anuncio') || '';
+            }
         } catch (e) { /* Si el navegador bloquea el almacenamiento, solo se usa la URL */ }
-        if (!desdeAnuncio) return;
 
-        var AVISO = 'Vi tu anuncio en Google. ';
+        // Arma el texto final a partir del mensaje original del botón
+        function armarTexto(original) {
+            var texto = (original || 'Hola Rafael, quiero información.').trim();
+            if (desdeAnuncio) {
+                var aviso = producto
+                    ? 'vi tu anuncio de ' + producto + ' en Google. '
+                    : 'vi tu anuncio en Google. ';
+                if (texto.indexOf(SALUDO) === 0) {
+                    // "Hola Rafael, quiero cotizar…" → "Hola Rafael, vi tu anuncio de … en Google. Quiero cotizar…"
+                    var resto = texto.slice(SALUDO.length);
+                    texto = SALUDO + aviso + resto.charAt(0).toUpperCase() + resto.slice(1);
+                } else {
+                    texto = aviso.charAt(0).toUpperCase() + aviso.slice(1) + texto;
+                }
+            }
+            return PREFIJO + texto;
+        }
 
-        // Se ejecuta al terminar de cargar la página para incluir también el botón flotante
-        function marcarEnlaces() {
-        document.querySelectorAll('a[href*="wa.me/"]').forEach(function (enlace) {
+        // Ajusta un enlace de WhatsApp. Guarda el mensaje original del botón
+        // para no repetir el prefijo y para respetar los mensajes que cambian
+        // (por ejemplo, el de la calculadora de PPR).
+        function marcar(enlace) {
             try {
                 var url = new URL(enlace.href);
-                var texto = url.searchParams.get('text') || 'Hola Rafael, quiero información.';
-                if (texto.indexOf(AVISO.trim()) > -1) return; // ya marcado
-
-                // "Hola Rafael, quiero cotizar…" → "Hola Rafael, vi tu anuncio en Google. Quiero cotizar…"
-                var saludo = 'Hola Rafael, ';
-                if (texto.indexOf(saludo) === 0) {
-                    var resto = texto.slice(saludo.length);
-                    texto = saludo + AVISO.charAt(0).toLowerCase() + AVISO.slice(1) +
-                            resto.charAt(0).toUpperCase() + resto.slice(1);
-                } else {
-                    texto = AVISO + texto;
+                var actual = url.searchParams.get('text') || '';
+                if (enlace.dataset.waFinal !== actual) {
+                    enlace.dataset.waOriginal = actual; // el botón trae un mensaje nuevo
                 }
-                url.searchParams.set('text', texto);
+                var final = armarTexto(enlace.dataset.waOriginal);
+                url.searchParams.set('text', final);
                 enlace.href = url.toString();
+                enlace.dataset.waFinal = final;
             } catch (e) { /* Si un enlace no se puede leer, se deja como está */ }
-        });
         }
+
+        function marcarTodos() {
+            document.querySelectorAll('a[href*="wa.me/"]').forEach(marcar);
+        }
+
+        // Al cargar la página
         if (document.readyState === 'loading') {
-            document.addEventListener('DOMContentLoaded', marcarEnlaces);
+            document.addEventListener('DOMContentLoaded', marcarTodos);
         } else {
-            marcarEnlaces();
+            marcarTodos();
         }
+
+        // Y justo al hacer clic (cubre botones que cambian después, como la calculadora)
+        document.addEventListener('click', function (e) {
+            var enlace = e.target.closest ? e.target.closest('a[href*="wa.me/"]') : null;
+            if (enlace) marcar(enlace);
+        }, true);
     })();
 </script>
