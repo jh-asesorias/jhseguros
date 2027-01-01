@@ -193,6 +193,15 @@
                         .service-link:hover { background-color: #2a5298; color: white; }
         @media (prefers-reduced-motion: reduce) { .ticker-track { animation: none !important; } }
         
+        /* PREGUNTAS FRECUENTES DEL INICIO */
+        .faq-inicio { padding: 3rem 0 1rem; }
+        .faq-inicio .container { max-width: 850px; }
+        .faq-inicio h2 { font-family: 'Montserrat', sans-serif; color: #1e3c72; font-size: 1.6rem; text-align: center; margin-bottom: 1.5rem; }
+        .faq-inicio details { background: #fff; border-left: 4px solid #6a3fa0; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.05); margin-bottom: 12px; padding: 16px 20px; }
+        .faq-inicio summary { cursor: pointer; font-family: 'Montserrat', sans-serif; font-weight: 600; color: #1e3c72; }
+        .faq-inicio details p { margin-top: 10px; color: #444; line-height: 1.6; text-align: left; }
+        .faq-inicio details a { color: #2a5298; font-weight: 600; }
+        
         /* CTA & DETALLES */
         .cta-section { background: linear-gradient(135deg, #2a5298, #1e3c72); color: white; padding: 3rem 0; text-align: center; }
         .cta-title { font-family: 'Montserrat', sans-serif; font-size: 1.8rem; margin-bottom: 1.5rem; }
@@ -479,6 +488,54 @@ details[open] summary ~ * {
         .ico .jh-solo { width: 20px; height: 20px; color: inherit; }
         svg.jh-fill { fill: currentColor; stroke: none; }
     </style>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿La asesoría tiene algún costo?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. La asesoría es sin costo para ti. Mi remuneración como agente la paga la aseguradora, y el precio de tu póliza es el que establece cada compañía en su tarifa. Te explico las opciones y tú decides con calma, sin compromiso."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Con qué aseguradoras trabajas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Trabajo con aseguradoras autorizadas en México como AXA Seguros, CHUBB Seguros, GNP Seguros, HDI Seguros, Quálitas Compañía de Seguros y Seguros Monterrey New York Life. Esto me permite comparar coberturas, deducibles y precios para recomendarte la opción que mejor se ajuste a tu necesidad y a tu presupuesto."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cómo puedo comprobar que eres un agente autorizado?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cuento con las cédulas A1 H382035 y B Y415335, otorgadas por la Comisión Nacional de Seguros y Fianzas (CNSF). En la sección Autorizaciones encontrarás los pasos para verificarlas directamente en la consulta pública de la CNSF."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Atiendes fuera de Tamaulipas?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Atiendo en todo México. La cotización, la explicación de coberturas y la contratación se realizan por WhatsApp, llamada, videollamada y/o correo electrónico, y la póliza se emite de forma electrónica y/o digital. Mi presencia física está en Reynosa y Ciudad Victoria."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Si tengo un siniestro, ¿me ayudas con el trámite?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sí. Te oriento desde el primer momento: qué documentos reunir, cómo presentar la reclamación ante la aseguradora y cómo dar seguimiento hasta su resolución. La aprobación y el pago dependen de las condiciones generales de tu póliza."
+      }
+    }
+  ]
+}
+    </script>
 </head>
 <body>
     {% include header.html %}
@@ -543,7 +600,7 @@ details[open] summary ~ * {
             <section class="intro-jh" style="max-width: 1000px; margin: 0 auto; padding: 2.5rem 20px 1rem; line-height: 1.75; color: #374151; font-size: 1.05rem;">
             <h2 style="color: #1e3c72; font-family: 'Montserrat', sans-serif; font-size: 1.5rem; margin-bottom: 1rem;">Protege a tu familia y tu patrimonio, con claridad</h2>
             <p>Un imprevisto de salud, un accidente o la llegada del retiro pueden afectar el patrimonio de toda una vida. Contar con la protección adecuada, contratada con tiempo, ayuda a que tu familia no tenga que enfrentar esos gastos sola.</p>
-                        <p>Soy Rafael Jiménez Sánchez, agente de seguros certificado ante la Comisión Nacional de Seguros y Fianzas (CNSF). Trabajo con aseguradoras como AXA, CHUBB y HDI Seguros, Qualitas Compañia de Seguros y Seguros Monterrey New York Life, te explico en palabras claras qué cubre cada póliza, qué no cubre y qué implica: <a href="/gmm/">Gastos Médicos Mayores</a>, <a href="/ppr/">Planes Personales de Retiro</a>, <a href="/vida/">Seguro de Vida</a>, <a href="/educacion/">ahorro educativo para tus hijos</a>, <a href="/mujer/">protección para la mujer</a>, así como seguros para <a href="/auto/">autos</a>, <a href="/embarcaciones/">embarcaciones</a>, <a href="/hogar/">hogar</a>, <a href="/negocio/">empresas</a> y escuelas, entre otros. Antes de contratar conviene conocer el deducible, el coaseguro y las exclusiones; por eso mis <a href="/recursos/">guías</a> los explican con ejemplos sencillos.</p>
+                        <p>Soy Rafael Jiménez Sánchez, agente de seguros certificado ante la Comisión Nacional de Seguros y Fianzas (CNSF). Trabajo con aseguradoras como AXA Seguros, CHUBB Seguros, GNP Seguros, HDI Seguros, Quálitas Compañía de Seguros y Seguros Monterrey New York Life. Te explico en palabras claras qué cubre cada póliza, qué no cubre y qué implica: <a href="/gmm/">Gastos Médicos Mayores</a>, <a href="/ppr/">Planes Personales de Retiro</a>, <a href="/vida/">Seguro de Vida</a>, <a href="/educacion/">ahorro educativo para tus hijos</a>, <a href="/mujer/">protección para la mujer</a>, así como seguros para <a href="/auto/">autos</a>, <a href="/embarcaciones/">embarcaciones</a>, <a href="/hogar/">hogar</a>, <a href="/negocio/">empresas</a> y escuelas, entre otros. Antes de contratar conviene conocer el deducible, el coaseguro y las exclusiones; por eso mis <a href="/recursos/">guías</a> los explican con ejemplos sencillos.</p>
             <p>Atiendo en todo México, con presencia en Reynosa y Ciudad Victoria. Cuéntame tu situación y revisamos tus opciones sin compromiso. Las coberturas y condiciones finales dependen de la póliza de cada aseguradora.</p>
         </section>
         
@@ -617,6 +674,18 @@ details[open] summary ~ * {
             </div>
         </section>
         
+        <!-- Preguntas frecuentes del inicio -->
+        <section class="faq-inicio" id="preguntas-frecuentes">
+            <div class="container">
+                <h2>Preguntas frecuentes</h2>
+                <details><summary>¿La asesoría tiene algún costo?</summary><p>No. La asesoría es sin costo para ti. Mi remuneración como agente la paga la aseguradora, y el precio de tu póliza es el que establece cada compañía en su tarifa. Te explico las opciones y tú decides con calma, sin compromiso.</p></details>
+                <details><summary>¿Con qué aseguradoras trabajas?</summary><p>Trabajo con aseguradoras autorizadas en México como AXA Seguros, CHUBB Seguros, GNP Seguros, HDI Seguros, Quálitas Compañía de Seguros y Seguros Monterrey New York Life. Esto me permite comparar coberturas, deducibles y precios para recomendarte la opción que mejor se ajuste a tu necesidad y a tu presupuesto.</p></details>
+                <details><summary>¿Cómo puedo comprobar que eres un agente autorizado?</summary><p>Cuento con las cédulas A1 H382035 y B Y415335, otorgadas por la Comisión Nacional de Seguros y Fianzas (CNSF). En la sección <a href="/autorizaciones/">Autorizaciones</a> encontrarás los pasos para verificarlas directamente en la consulta pública de la CNSF.</p></details>
+                <details><summary>¿Atiendes fuera de Tamaulipas?</summary><p>Sí. Atiendo en todo México. La cotización, la explicación de coberturas y la contratación se realizan por WhatsApp, llamada, videollamada y/o correo electrónico, y la póliza se emite de forma electrónica y/o digital. Mi presencia física está en Reynosa y Ciudad Victoria.</p></details>
+                <details><summary>Si tengo un siniestro, ¿me ayudas con el trámite?</summary><p>Sí. Te oriento desde el primer momento: qué documentos reunir, cómo presentar la reclamación ante la aseguradora y cómo dar seguimiento hasta su resolución. La aprobación y el pago dependen de las condiciones generales de tu póliza.</p></details>
+            </div>
+        </section>
+
     <section class="cta-section-jh" style="padding: 1rem 20px 3rem;">
         {% include contacto-cta.html titulo="¿Listo para proteger tu futuro?" texto="Cuéntame tu caso y te presento opciones de aseguradoras autorizadas, comparadas de forma clara y sin compromiso." puntos="Asesoría sin costo|Atención en todo México" wa="https://wa.me/528343117556?text=Hola%20Rafael%2C%20quiero%20informaci%C3%B3n%20sobre%20seguros" %}
     </section>
