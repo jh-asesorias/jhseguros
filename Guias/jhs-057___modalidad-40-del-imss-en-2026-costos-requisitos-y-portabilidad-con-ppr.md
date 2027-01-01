@@ -5,6 +5,8 @@ description: "Guía sobre la Modalidad 40 del IMSS en 2026: nuevos costos, requi
 resumen: "Guía completa sobre la Modalidad 40 del IMSS en 2026. Conoce los nuevos costos de aportación, requisitos de inscripción y cómo complementarla con un PPR o Plan de Ahorro."
 aseguradoras: Seguros Monterrey New York Life
 permalink: /recursos/jhs-057___modalidad-40-del-imss-en-2026-costos-requisitos-y-estrategia-con-ppr/
+fecha_publicacion: 2026-06-29
+fecha_revision: 2026-11-12
 redirect_from:
   - /recursos/jhs-057___modalidad-40-del-imss-en-2026-costos-requisitos-y-portabilidad-con-ppr/
 categoria: ppr

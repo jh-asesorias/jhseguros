@@ -5,6 +5,8 @@ description: Comparamos AFORE vs. PPR. Conoce las diferencias en rendimientos, f
 resumen: "Comparamos AFORE vs. PPR: Conoce las diferencias en rendimientos, flexibilidad de portafolios de inversión y las ventajas fiscales exclusivas de un plan privado."
 aseguradoras: Seguros Monterrey New York Life
 permalink: /recursos/jhs-019___cual-es-la-diferencia-entre-mi-afore-y-un-plan-personal-de-retiro-ppr/
+fecha_publicacion: 2026-06-29
+fecha_revision: 2026-11-12
 categoria: ppr
 ---
 

@@ -5,6 +5,8 @@ description: "Conoce cómo te asesoro y acompaño paso a paso en el trámite de 
 resumen: "Descubre cómo te acompaño de la mano a tramitar tus reembolsos y programaciones de cirugía ante la aseguradora para facilitar que tu reembolso se tramite correctamente."
 aseguradoras: AXA, CHUBB, HDI, Seguros Monterrey New York Life
 permalink: /recursos/jhs-049___tu-me-ayudas-a-tramitar-el-reembolso-si-tengo-un-siniestro/
+fecha_publicacion: 2026-06-29
+fecha_revision: 2026-11-12
 categoria: asesoria
 ---
 

@@ -5,6 +5,8 @@ description: "Descubre si el dinero de una SeguBeca en México es exclusivo para
 resumen: "Descubre si el dinero de un seguro educativo es exclusivo para colegiaturas o si puedes usarlo libremente para manutención, materiales o un negocio para tu hijo."
 aseguradoras: Seguros Monterrey New York Life
 permalink: /recursos/jhs-033___el-dinero-es-exclusivo-para-pagar-la-colegiatura/
+fecha_publicacion: 2026-06-29
+fecha_revision: 2026-11-12
 redirect_from:
   - /recursos/jhs-031___el-dinero-es-exclusivo-for-pagar-la-colegiatura/
 categoria: educacion

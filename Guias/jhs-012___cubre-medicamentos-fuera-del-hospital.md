@@ -5,6 +5,8 @@ description: Descubre si tu seguro de gastos médicos mayores cubre medicamentos
 resumen: Descubre si tu seguro médico cubre medicamentos fuera del hospital y cómo tramitar el reembolso o adquirirlos mediante farmacias en convenio.
 aseguradoras: AXA, Seguros Monterrey New York Life, HDI, CHUBB
 permalink: /recursos/jhs-012___cubre-medicamentos-fuera-del-hospital/
+fecha_publicacion: 2026-06-28
+fecha_revision: 2026-11-12
 categoria: gmm
 ---
 

@@ -5,6 +5,8 @@ description: "Conoce qué es un seguro educativo o SeguBeca en México: un plan 
 resumen: "¿Qué es un seguro educativo o segubeca? Conoce este plan de ahorro pactado por contrato para financiar la carrera universitaria de tus hijos a los 18 años."
 aseguradoras: Seguros Monterrey New York Life
 permalink: /recursos/jhs-029___que-es-un-seguro-educativo-seguro-universitario-o-segubeca/
+fecha_publicacion: 2026-06-28
+fecha_revision: 2026-11-12
 categoria: educacion
 ---
 

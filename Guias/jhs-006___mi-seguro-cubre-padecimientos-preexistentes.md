@@ -5,6 +5,8 @@ description: Descubre si tu seguro de gastos médicos mayores cubre enfermedades
 resumen: Conoce si los seguros de gastos médicos mayores cubren padecimientos preexistentes en México, sus exclusiones, evaluaciones médicas y periodos de espera.
 aseguradoras: AXA, Seguros Monterrey New York Life, HDI, CHUBB
 permalink: /recursos/jhs-006___mi-seguro-cubre-padecimientos-preexistentes/
+fecha_publicacion: 2026-06-28
+fecha_revision: 2026-11-12
 categoria: gmm
 ---
 

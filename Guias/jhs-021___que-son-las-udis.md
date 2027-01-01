@@ -5,6 +5,8 @@ description: Descubre qué son las UDIS en México, cómo las actualiza el Banco
 resumen: Descubre qué son las UDIS (Unidades de Inversión) en México y por qué ayudan a proteger el poder adquisitivo frente a la inflación en planes de ahorro y seguros.
 aseguradoras: Seguros Monterrey New York Life
 permalink: /recursos/jhs-021___que-son-las-udis/
+fecha_publicacion: 2026-06-29
+fecha_revision: 2026-11-12
 categoria: ppr
 ---
 

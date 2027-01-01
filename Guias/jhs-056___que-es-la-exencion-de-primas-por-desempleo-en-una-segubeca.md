@@ -5,6 +5,8 @@ description: "Descubre cómo funciona la exención de primas por desempleo en Se
 resumen: "Descubre cómo funciona la exención de pagos por desempleo en el seguro educativo SeguBeca. Conoce cómo ayuda a proteger la universidad de tus hijos ante un despido."
 aseguradoras: Seguros Monterrey New York Life
 permalink: /recursos/jhs-056___que-es-la-exencion-de-primas-por-desempleo-en-una-segubeca/
+fecha_publicacion: 2026-06-29
+fecha_revision: 2026-11-12
 categoria: educacion
 ---
 

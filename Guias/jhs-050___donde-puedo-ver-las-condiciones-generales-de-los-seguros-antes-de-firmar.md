@@ -5,6 +5,8 @@ description: "Aprende dónde consultar las condiciones generales de un seguro en
 resumen: "¿Dónde consultar las condiciones generales de un seguro antes de contratar? Accede al portal RECA de la CONDUSEF o solicítalas de forma digital y transparente."
 aseguradoras: AXA, CHUBB, HDI, Seguros Monterrey New York Life
 permalink: /recursos/jhs-050___donde-puedo-ver-las-condiciones-generales-de-los-seguros-antes-de-firmar/
+fecha_publicacion: 2026-06-28
+fecha_revision: 2026-11-12
 categoria: asesoria
 ---
 

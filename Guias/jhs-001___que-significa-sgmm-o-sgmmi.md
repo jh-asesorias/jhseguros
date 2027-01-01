@@ -5,6 +5,8 @@ description: Guía especializada sobre el significado de SGMM y SGMMI en el sect
 resumen: Descubre qué significa SGMM y SGMMI en el sector asegurador mexicano. Conoce cómo funciona este seguro de gastos médicos mayores y por qué ayuda a proteger el patrimonio familiar ante gastos médicos de alto costo.
 aseguradoras: AXA, Seguros Monterrey New York Life, HDI, CHUBB
 permalink: /recursos/jhs-001___que-significa-sgmm-o-sgmmi/
+fecha_publicacion: 2026-06-28
+fecha_revision: 2026-11-12
 categoria: gmm
 ---
 

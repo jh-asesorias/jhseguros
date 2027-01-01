@@ -5,6 +5,8 @@ description: Descubre cómo funciona la cobertura de emergencia médica en el ex
 resumen: Descubre cómo funciona la cobertura de emergencia médica en el extranjero de tu seguro de gastos médicos mayores y qué pasos seguir si enfermas viajando.
 aseguradoras: AXA, Seguros Monterrey New York Life, HDI, CHUBB
 permalink: /recursos/jhs-007___que-pasa-si-tengo-una-emergencia-en-el-extranjero/
+fecha_publicacion: 2026-06-28
+fecha_revision: 2026-11-12
 categoria: gmm
 ---
 

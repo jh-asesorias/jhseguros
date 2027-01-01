@@ -5,6 +5,8 @@ description: "Conoce el anticipo por enfermedad terminal en tu seguro de vida en
 resumen: "Descubre la cobertura de anticipo por enfermedad terminal: cómo solicitar hasta el 50% de la suma asegurada de tu póliza de vida para costear tratamientos médicos."
 aseguradoras: Seguros Monterrey New York Life
 permalink: /recursos/jhs-044___que-pasa-si-me-diagnostican-enfermedad-terminal/
+fecha_publicacion: 2026-06-29
+fecha_revision: 2026-11-12
 redirect_from:
   - /recursos/jhs-042___que-pasa-si-me-diagnostican-enfermedad-terminal/
 categoria: vida

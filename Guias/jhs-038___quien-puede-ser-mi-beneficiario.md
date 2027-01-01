@@ -5,6 +5,8 @@ description: "Conoce quién puede ser beneficiario en tu seguro de vida en Méxi
 resumen: "Aprende quién puede ser beneficiario en tu seguro de vida, las reglas de designación y cómo modificar los porcentajes de tu póliza de forma libre y segura."
 aseguradoras: Seguros Monterrey New York Life
 permalink: /recursos/jhs-038___quien-puede-ser-mi-beneficiario/
+fecha_publicacion: 2026-06-28
+fecha_revision: 2026-11-12
 redirect_from:
   - /recursos/jhs-036___quien-puede-ser-mi-beneficiario/
 categoria: vida

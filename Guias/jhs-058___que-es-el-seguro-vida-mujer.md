@@ -5,6 +5,8 @@ description: "Descubre cómo funciona el seguro Vida Mujer: plan dotal a 20 año
 resumen: "Descubre el seguro Vida Mujer: plan dotal a 20 años en UDIS/USD con ahorro, retorno del 115% y protección por padecimientos femeninos, vida e invalidez."
 aseguradoras: Seguros Monterrey New York Life
 permalink: /recursos/jhs-058___que-es-el-seguro-vida-mujer/
+fecha_publicacion: 2026-06-30
+fecha_revision: 2026-11-12
 categoria: vida
 ---
 

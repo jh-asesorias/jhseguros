@@ -5,6 +5,8 @@ description: Descubre si el SGMM en México cubre cirugías oncológicas, quimio
 resumen: ¿El seguro de gastos médicos cubre el tratamiento de cáncer, quimioterapias y radioterapias? Conoce los alcances de la cobertura oncológica en México.
 aseguradoras: AXA, Seguros Monterrey New York Life, HDI, CHUBB
 permalink: /recursos/jhs-011___el-seguro-cubre-tratamientos-de-cancer-quimioterapias-y-radioterapias/
+fecha_publicacion: 2026-06-29
+fecha_revision: 2026-11-12
 categoria: gmm
 ---
 

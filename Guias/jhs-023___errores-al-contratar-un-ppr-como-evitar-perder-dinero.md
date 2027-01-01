@@ -5,6 +5,8 @@ description: Descubre los errores más comunes al contratar un Plan Personal par
 resumen: Descubre los errores más comunes al contratar un Plan Personal para el Retiro (PPR) en México y aprende cómo hacer tus aportaciones deducibles ante el SAT.
 aseguradoras: Seguros Monterrey New York Life
 permalink: /recursos/jhs-023___errores-al-contratar-un-ppr-como-evitar-perder-dinero/
+fecha_publicacion: 2026-06-29
+fecha_revision: 2026-11-12
 categoria: ppr
 ---
 

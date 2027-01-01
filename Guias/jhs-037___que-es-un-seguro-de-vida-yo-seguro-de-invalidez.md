@@ -5,6 +5,8 @@ description: "Conoce qué es un seguro de vida e invalidez en México: una prote
 resumen: "Conoce cómo funciona esta protección financiera para asegurar el sustento de tu familia o protegerte si dejas de trabajar."
 aseguradoras: Seguros Monterrey New York Life
 permalink: /recursos/jhs-037___que-es-un-seguro-de-vida-y-o-seguro-de-invalidez/
+fecha_publicacion: 2026-06-29
+fecha_revision: 2026-11-12
 redirect_from:
   - /recursos/jhs-037___que-es-un-seguro-de-vida-yo-seguro-de-invalidez/
   - /recursos/jhs-035___que-es-un-seguro-de-vida-y-o-seguro-de-invalidez/

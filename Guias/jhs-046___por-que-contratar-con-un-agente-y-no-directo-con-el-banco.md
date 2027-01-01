@@ -5,6 +5,8 @@ description: "Descubre por qué conviene contratar con un agente de seguros cert
 resumen: "Comparamos: Contratar seguros con agente certificado vs. ventanilla del banco. Conoce las ventajas en asesoría personalizada, costos y soporte ante siniestros."
 aseguradoras: AXA, CHUBB, HDI, Seguros Monterrey New York Life
 permalink: /recursos/jhs-046___por-que-contratar-con-un-agente-y-no-directo-con-el-banco/
+fecha_publicacion: 2026-06-28
+fecha_revision: 2026-11-12
 categoria: asesoria
 ---
 

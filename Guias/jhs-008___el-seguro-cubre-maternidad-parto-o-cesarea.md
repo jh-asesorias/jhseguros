@@ -5,6 +5,8 @@ description: Conoce cómo funciona la cobertura de maternidad, parto o cesárea 
 resumen: ¿El seguro de gastos médicos mayores cubre el embarazo, parto o cesárea? Conoce los requisitos de la ayuda por maternidad y el periodo de espera obligatorio.
 aseguradoras: AXA, Seguros Monterrey New York Life, HDI, CHUBB
 permalink: /recursos/jhs-008___el-seguro-cubre-maternidad-parto-o-cesarea/
+fecha_publicacion: 2026-06-29
+fecha_revision: 2026-11-12
 categoria: gmm
 ---
 

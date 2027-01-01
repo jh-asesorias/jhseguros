@@ -5,6 +5,8 @@ description: Descubre cuál es la edad máxima para contratar un seguro de gasto
 resumen: Descubre cuál es la edad máxima para contratar un seguro de gastos médicos mayores en México y los beneficios de mantener tu renovación automática vitalicia.
 aseguradoras: AXA, Seguros Monterrey New York Life, HDI, CHUBB
 permalink: /recursos/jhs-014___hasta-que-edad-puedo-contratar-un-seguro-de-gastos-medicos-mayores/
+fecha_publicacion: 2026-06-28
+fecha_revision: 2026-11-12
 categoria: gmm
 ---
 

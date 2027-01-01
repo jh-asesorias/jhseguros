@@ -5,6 +5,8 @@ description: "Descubre qué cubre la cobertura de fenómenos hidrometeorológico
 resumen: "¿Qué cubre el seguro contra huracanes en México este 2026? Conoce los alcances de la cobertura de riesgos hidrometeorológicos para cuidar tu patrimonio."
 aseguradoras: AXA, CHUBB
 permalink: /recursos/jhs-052___seguro-de-huracanes-2026-tu-casa-o-pyme-esta-protegida/
+fecha_publicacion: 2026-06-29
+fecha_revision: 2026-11-12
 categoria: hogar
 ---
 

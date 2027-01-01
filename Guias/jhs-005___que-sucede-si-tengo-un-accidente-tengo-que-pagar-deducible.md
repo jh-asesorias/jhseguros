@@ -5,6 +5,8 @@ description: Descubre si debes pagar deducible ante un accidente en tu seguro de
 resumen: Descubre si debes pagar deducible en caso de sufrir un accidente. Conoce la cláusula de eliminación de deducible por accidente en seguros de gastos médicos mayores.
 aseguradoras: AXA, Seguros Monterrey New York Life, HDI, CHUBB
 permalink: /recursos/jhs-005___que-sucede-si-tengo-un-accidente-tengo-que-pagar-deducible/
+fecha_publicacion: 2026-06-28
+fecha_revision: 2026-11-12
 categoria: gmm
 ---
 

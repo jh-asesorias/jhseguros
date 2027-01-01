@@ -5,6 +5,8 @@ description: "Comparamos el seguro de caseta de CAPUFE contra una póliza de cob
 resumen: "¿El seguro de la caseta de CAPUFE es suficiente? Comparamos sus límites contra una póliza de cobertura amplia para tus vacaciones de verano."
 aseguradoras: AXA, CHUBB, HDI
 permalink: /recursos/jhs-054___seguro-de-capufe-vs-cobertura-amplia-diferencias-en-carretera/
+fecha_publicacion: 2026-06-29
+fecha_revision: 2026-11-12
 categoria: auto
 ---
 

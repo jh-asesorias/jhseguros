@@ -5,6 +5,8 @@ description: "Conoce a qué edad puedes retirar tu fondo de PPR en México segú
 resumen: Conoce a qué edad puedes retirar el fondo de tu PPR y las opciones disponibles según la ley (un solo pago en efectivo o mediante rentas mensuales vitalicias).
 aseguradoras: Seguros Monterrey New York Life
 permalink: /recursos/jhs-026___a-que-edad-puedo-retirar-mi-dinero-y-como-me-lo-entregan/
+fecha_publicacion: 2026-06-29
+fecha_revision: 2026-11-12
 categoria: ppr
 ---
 

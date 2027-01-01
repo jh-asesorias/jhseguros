@@ -5,6 +5,8 @@ description: Descubre cuánto cuesta un día de terapia intensiva en un hospital
 resumen: Descubre cuánto cuesta un día de terapia intensiva en un hospital privado en México y por qué un seguro de gastos médicos mayores es vital ante emergencias.
 aseguradoras: AXA, Seguros Monterrey New York Life, HDI, CHUBB
 permalink: /recursos/jhs-017___cuanto-ronda-el-costo-de-un-dia-de-terapia-intensiva-en-un-hospital-privado/
+fecha_publicacion: 2026-06-28
+fecha_revision: 2026-11-12
 categoria: gmm
 ---
 

@@ -5,6 +5,8 @@ description: Conoce cómo funciona un Plan Personal de Retiro (PPR) en México, 
 resumen: ¿Qué es un PPR (Plan Personal de Retiro)? Conoce cómo funciona este fondo de inversión privado y cómo construir una jubilación sólida.
 aseguradoras: Seguros Monterrey New York Life
 permalink: /recursos/jhs-018___que-es-un-plan-personal-de-retiro-ppr/
+fecha_publicacion: 2026-06-28
+fecha_revision: 2026-11-12
 categoria: ppr
 ---
 
