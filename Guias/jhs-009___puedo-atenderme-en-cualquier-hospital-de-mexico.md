@@ -5,6 +5,8 @@ description: Conoce cómo funcionan las redes y niveles hospitalarios en tu segu
 resumen: ¿Puedo ir a cualquier hospital privado con mi seguro médico? Conoce los niveles hospitalarios, redes médicas y cómo evitar penalizaciones en tu coaseguro.
 aseguradoras: AXA, Seguros Monterrey New York Life, HDI, CHUBB
 permalink: /recursos/jhs-009___puedo-atenderme-en-cualquier-hospital-de-mexico/
+fecha_publicacion: 2026-06-28
+fecha_revision: 2026-11-12
 categoria: gmm
 ---
 

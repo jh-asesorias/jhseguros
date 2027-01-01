@@ -5,6 +5,8 @@ description: "Estrategias técnicas para reducir la prima de tu seguro de gastos
 resumen: "¿Tu póliza subió por la inflación médica de 2026? Realiza estrategias técnicas para bajar la prima sin perder tu antigüedad."
 aseguradoras: AXA, Seguros Monterrey New York Life
 permalink: /recursos/jhs-051___como-bajar-el-costo-de-tu-seguro-de-gastos-medicos-en-tus-renovaciones/
+fecha_publicacion: 2026-06-29
+fecha_revision: 2026-11-12
 redirect_from:
   - /recursos/jhs-051___como-bajar-el-costo-de-tu-seguro-de-gastos-medicos-en-tus-renovaciones-2026/
 categoria: gmm

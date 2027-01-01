@@ -5,6 +5,8 @@ description: "Conoce la exención de primas por invalidez total y permanente en 
 resumen: "¿Qué pasa con el seguro universitario si sufres una invalidez total? Conoce la cláusula que te exime de pagos y busca asegurar la entrega del dinero a tu hijo."
 aseguradoras: Seguros Monterrey New York Life
 permalink: /recursos/jhs-032___que-sucede-si-sufro-una-invalidez-y-ya-no-puedo-seguir-pagando/
+fecha_publicacion: 2026-06-29
+fecha_revision: 2026-11-12
 categoria: educacion
 ---
 

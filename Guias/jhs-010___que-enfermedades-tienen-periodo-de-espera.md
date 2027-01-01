@@ -5,6 +5,8 @@ description: Consulta qué enfermedades tienen periodos de espera en los seguros
 resumen: Consulta qué enfermedades tienen periodos de espera en los seguros de gastos médicos (cáncer, hernias, rodillas) y por qué es vital la antigüedad de tu póliza.
 aseguradoras: AXA, Seguros Monterrey New York Life, HDI, CHUBB
 permalink: /recursos/jhs-010___que-enfermedades-tienen-periodo-de-espera/
+fecha_publicacion: 2026-06-28
+fecha_revision: 2026-11-12
 categoria: gmm
 ---
 

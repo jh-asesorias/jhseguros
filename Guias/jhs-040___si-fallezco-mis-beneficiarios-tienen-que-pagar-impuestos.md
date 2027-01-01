@@ -5,6 +5,8 @@ description: "Conoce el artículo 93 de la LISR: descubre por qué las indemniza
 resumen: "Conoce el artículo 93 de la LISR: ¿Los beneficiarios de un seguro de vida pagan impuestos en México? Descubre por qué las sumas por fallecimiento están exentas."
 aseguradoras: Seguros Monterrey New York Life
 permalink: /recursos/jhs-040___si-fallezco-mis-beneficiarios-tienen-que-pagar-impuestos/
+fecha_publicacion: 2026-06-29
+fecha_revision: 2026-11-12
 redirect_from:
   - /recursos/jhs-038___si-fallezco-mis-beneficiarios-tienen-que-pagar-impuestos/
 categoria: vida

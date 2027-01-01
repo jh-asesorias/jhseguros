@@ -5,6 +5,8 @@ description: "Conoce qué es el seguro Vida Mujer en México: protección por fa
 resumen: "Conoce el Seguro Vida Mujer: un plan diseñado para ti que ofrece protección por fallecimiento y apoyo en efectivo ante cáncer femenino o complicaciones de embarazo."
 aseguradoras: Seguros Monterrey New York Life
 permalink: /recursos/jhs-042___el-seguro-vida-mujer-es-diferente-a-uno-normal/
+fecha_publicacion: 2026-06-29
+fecha_revision: 2026-11-12
 redirect_from:
   - /recursos/jhs-040___el-seguro-vida-mujer-es-diferente-a-uno-normal/
 categoria: vida

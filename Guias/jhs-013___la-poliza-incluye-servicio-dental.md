@@ -5,6 +5,8 @@ description: Descubre si el seguro de gastos médicos mayores en México cubre d
 resumen: ¿Los seguros de gastos médicos mayores incluyen cobertura dental? Conoce los tratamientos preventivos que cubre y cuándo contratar un plan dental avanzado.
 aseguradoras: AXA, Seguros Monterrey New York Life, HDI, CHUBB
 permalink: /recursos/jhs-013___la-poliza-incluye-servicio-dental/
+fecha_publicacion: 2026-06-29
+fecha_revision: 2026-11-12
 categoria: gmm
 ---
 

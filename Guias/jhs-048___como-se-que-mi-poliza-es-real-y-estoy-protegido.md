@@ -5,6 +5,8 @@ description: "Aprende a verificar la autenticidad de tu póliza de seguro en Mé
 resumen: "Aprende cómo verificar que tu póliza de seguro es real y está vigente en el portal oficial de la CNSF o llamando directamente a los números de la aseguradora."
 aseguradoras: AXA, CHUBB, HDI, Seguros Monterrey New York Life
 permalink: /recursos/jhs-048___como-se-que-mi-poliza-es-real-y-estoy-protegido/
+fecha_publicacion: 2026-06-29
+fecha_revision: 2026-11-12
 categoria: asesoria
 ---
 

@@ -5,6 +5,8 @@ description: "Descubre si tu seguro de auto mexicano te cubre al cruzar a Texas:
 resumen: "Evita multas en EE.UU. Descubre si tu seguro de auto mexicano incluye la Responsabilidad Civil Extranjera (RC USA) para viajar a Texas este verano."
 aseguradoras: CHUBB, HDI
 permalink: /recursos/jhs-053___seguro-de-auto-para-viajar-a-texas-2026-sirve-mi-poliza/
+fecha_publicacion: 2026-06-29
+fecha_revision: 2026-11-12
 categoria: auto
 ---
 

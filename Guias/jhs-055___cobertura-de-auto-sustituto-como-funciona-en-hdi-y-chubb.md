@@ -5,6 +5,8 @@ description: "Descubre cómo activar la cobertura de auto sustituto o auto relev
 resumen: "¿Chocaste o te robaron el auto? Descubre cómo activar la cobertura de auto sustituto o auto relevo en tu póliza de auto, sin pagar deducible, según las condiciones de cada aseguradora."
 aseguradoras: CHUBB, HDI
 permalink: /recursos/jhs-055___cobertura-de-auto-sustituto-como-funciona-en-hdi-y-chubb/
+fecha_publicacion: 2026-06-29
+fecha_revision: 2026-11-12
 categoria: auto
 ---
 

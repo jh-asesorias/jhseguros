@@ -5,6 +5,8 @@ description: "Descubre cuál es la edad más conveniente para contratar una Segu
 resumen: "Descubre cuál es la edad más conveniente para contratar un seguro educativo universitario y cómo el interés compuesto te ayuda a ahorrar mensualidades más bajas."
 aseguradoras: Seguros Monterrey New York Life
 permalink: /recursos/jhs-036___desde-que-edad-del-nino-me-conviene-contratar/
+fecha_publicacion: 2026-06-28
+fecha_revision: 2026-11-12
 redirect_from:
   - /recursos/jhs-034___desde-que-edad-del-nino-me-conviene-contratar/
 categoria: educacion

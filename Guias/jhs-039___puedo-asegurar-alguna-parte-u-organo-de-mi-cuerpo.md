@@ -5,6 +5,8 @@ description: "Descubre cómo funciona la cobertura de pérdidas orgánicas y enf
 resumen: "¿Se puede asegurar una parte del cuerpo o un órgano? Descubre la cobertura de pérdidas orgánicas por accidente, pensada para médicos, cirujanos y músicos."
 aseguradoras: Seguros Monterrey New York Life
 permalink: /recursos/jhs-039___puedo-asegurar-alguna-parte-u-organo-de-mi-cuerpo/
+fecha_publicacion: 2026-06-29
+fecha_revision: 2026-11-12
 redirect_from:
   - /recursos/jhs-037___puedo-asegurar-alguna-parte-u-organo-de-mi-cuerpo/
 categoria: vida

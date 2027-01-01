@@ -5,6 +5,8 @@ description: Conoce de forma detallada qué cubre un SGMM en México, desde hosp
 resumen: "Conoce de forma detallada qué cubre un Seguro de Gastos Médicos Mayores (SGMM) en México: hospitalización, honorarios médicos, cirugías, medicamentos y más."
 aseguradoras: AXA, Seguros Monterrey New York Life, HDI, CHUBB
 permalink: /recursos/jhs-002___que-cubre-un-sgmm-o-seguro-de-gastos-medicos-mayores/
+fecha_publicacion: 2026-06-29
+fecha_revision: 2026-11-12
 categoria: gmm
 ---
 

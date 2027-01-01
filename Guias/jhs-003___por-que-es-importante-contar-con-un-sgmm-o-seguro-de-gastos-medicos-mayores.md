@@ -5,6 +5,8 @@ description: Descubre por qué un Seguro de Gastos Médicos Mayores protege tu p
 resumen: Protege tus finanzas familiares ante accidentes o enfermedades costosas con acceso a hospitales privados de México, según las condiciones de tu póliza.
 aseguradoras: AXA, Seguros Monterrey New York Life, HDI, CHUBB
 permalink: /recursos/jhs-003___por-que-es-importante-contar-con-un-sgmm-o-seguro-de-gastos-medicos-mayores/
+fecha_publicacion: 2026-06-29
+fecha_revision: 2026-11-12
 categoria: gmm
 ---
 

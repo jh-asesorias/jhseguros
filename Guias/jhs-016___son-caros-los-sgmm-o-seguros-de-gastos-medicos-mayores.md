@@ -5,6 +5,8 @@ description: Analizamos el costo promedio de un seguro de gastos médicos mayore
 resumen: ¿Es caro un seguro de gastos médicos mayores? Analizamos cómo se calcula el costo de la prima y las opciones accesibles para proteger tu salud y patrimonio.
 aseguradoras: AXA, Seguros Monterrey New York Life, HDI, CHUBB
 permalink: /recursos/jhs-016___son-caros-los-sgmm-o-seguros-de-gastos-medicos-mayores/
+fecha_publicacion: 2026-06-28
+fecha_revision: 2026-11-12
 categoria: gmm
 ---
 
